@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:8000/countries/9
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Italy\",\r
+
+    \    \"capital\": \"Rome\",\r
+
+    \    \"region\": \"Europe\"\r
+
+    }"
+order: 3000

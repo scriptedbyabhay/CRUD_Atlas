@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://127.0.0.1:8000/countries?region=Europe
+method: GET
+queryParams:
+  region: Europe
+order: 1000

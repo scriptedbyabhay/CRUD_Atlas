@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:8000/countries
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Australia\",\r
+
+    \    \"capital\": \"Canberra\",\r
+
+    \    \"region\": \"Oceania\"\r
+
+    }"
+order: 2000
